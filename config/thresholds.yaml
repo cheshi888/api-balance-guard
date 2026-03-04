@@ -1,0 +1,25 @@
+# 余额阈值配置
+thresholds:
+  balance:
+    # 警告阈值（低于此值发送警告）
+    warning: 10.0
+    # 严重阈值（低于此值触发切换）
+    critical: 5.0
+    # 检测间隔（秒）
+    check_interval: 60
+
+  performance:
+    # 余额检测超时（毫秒）
+    balance_timeout: 10
+    # 任务暂停超时（毫秒）
+    pause_timeout: 1
+    # 备份压缩最大大小（KB）
+    backup_max_size: 5
+
+  notifications:
+    # Telegram通知开关
+    enabled: true
+    # 通知冷却时间（秒）
+    cooldown: 300
+    # 严重级别紧急通知冷却时间（秒）
+    critical_cooldown: 60

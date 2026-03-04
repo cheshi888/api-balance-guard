@@ -1,0 +1,8 @@
+{
+  "provider": "claude_backup",
+  "balance": 5.25,
+  "timestamp": "2026-03-04T22:24:52.678153",
+  "checksum": "d1261a44c94e69792fa30ca0eacfa104",
+  "status": "warning",
+  "compressed_size": 188
+}

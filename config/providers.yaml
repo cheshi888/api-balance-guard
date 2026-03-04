@@ -1,0 +1,25 @@
+# API服务提供商配置
+providers:
+  - name: claude_primary
+    type: anthropic
+    endpoint: https://147ai.online
+    api_key: sk-0U2i3c7GIbJhcI5ZlwuQ5Hbj614xrBG2Laf36SnMSoq81KgA
+    model: claude-3-5-sonnet
+    enabled: true
+    priority: 1
+
+  - name: claude_backup
+    type: anthropic
+    endpoint: https://api.anthropic.com
+    api_key: ${ANTHROPIC_API_KEY}
+    model: claude-3-5-sonnet
+    enabled: false
+    priority: 2
+
+  - name: openai_fallback
+    type: openai
+    endpoint: https://api.openai.com
+    api_key: ${OPENAI_API_KEY}
+    model: gpt-4o
+    enabled: false
+    priority: 3
